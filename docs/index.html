@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Persian Pronunciation Harness — Audio Comparison</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; background: #0d1117; color: #e6edf3; }
+    h1 { font-size: 1.6rem; margin-bottom: 0.4rem; }
+    p.sub { color: #8b949e; margin-top: 0; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 1.2rem; margin: 1.2rem 0; }
+    .badge { display: inline-block; font-size: 0.78rem; padding: 0.15rem 0.55rem; border-radius: 999px; background: #21262d; color: #58a6ff; margin-bottom: 0.6rem; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+    .box { background: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 0.9rem; }
+    .box h3 { margin: 0 0 0.5rem; font-size: 0.95rem; color: #8b949e; }
+    .fa { direction: rtl; font-family: Tahoma, Vazirmatn, sans-serif; font-size: 1.05rem; line-height: 1.7; margin: 0 0 0.8rem; }
+    audio { width: 100%; height: 38px; }
+    a { color: #58a6ff; }
+  </style>
+</head>
+<body>
+  <h1>Persian Pronunciation Harness — Audio Comparison</h1>
+  <p class="sub">Generated with <code>gemini-2.5-flash-preview-tts</code>. Compare raw Persian text vs. <code>persian-pronunciation</code> skill output.</p>
+
+  <div class="card">
+    <span class="badge">Epic / Classical · Voice: Fenrir</span>
+    <div class="grid">
+      <div class="box">
+        <h3>Without Skill (Raw)</h3>
+        <p class="fa">یل نریمان گرز گران برداشت و بر سر دشمن تاخت</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/epic_raw.wav"></audio>
+      </div>
+      <div class="box">
+        <h3>With Skill</h3>
+        <p class="fa">یَلِ نَریمان گُرزِ گِران بَرداشت و بَر سَرِ دُشمن تاخت</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/epic_skill.wav"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="badge">Colloquial · Voice: Puck</span>
+    <div class="grid">
+      <div class="box">
+        <h3>Without Skill (Raw)</h3>
+        <p class="fa">آخه دیگه نمی‌شه، می‌خوام برم سر کار ولی خوابم میاد</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/colloquial_raw.wav"></audio>
+      </div>
+      <div class="box">
+        <h3>With Skill</h3>
+        <p class="fa">آخه دیگه نمی‌شه، می‌خوام بِرَم سَرِ کار وَلی خوابَم میاد</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/colloquial_skill.wav"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="badge">Ghazal / Lyrical · Voice: Aoede</span>
+    <div class="grid">
+      <div class="box">
+        <h3>Without Skill (Raw)</h3>
+        <p class="fa">مهر تو در دل ماست، شمع شب تار ماست</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/ghazal_raw.wav"></audio>
+      </div>
+      <div class="box">
+        <h3>With Skill</h3>
+        <p class="fa">مِهرِ تو دَر دِلِ ماست، شَمعِ شَبِ تارِ ماست</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/ghazal_skill.wav"></audio>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="badge">Mixed Poetry · Voice: Aoede</span>
+    <div class="grid">
+      <div class="box">
+        <h3>Without Skill (Raw)</h3>
+        <p class="fa">در خانه مهر، گل سرخ باغ خوش می‌خندد<br>شیر ژیان از خواب شبانه بیدار شد</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/without_skill.wav"></audio>
+      </div>
+      <div class="box">
+        <h3>With Skill</h3>
+        <p class="fa">دَر خانه‌یِ مِهر، گُلِ سُرخِ باغ خُوش می‌خندد<br>شیرِ ژیان اَز خوابِ شبانه بیدار شُد</p>
+        <audio controls preload="none" src="https://raw.githubusercontent.com/armantalat/persian-pronunciation/main/demo/with_skill.wav"></audio>
+      </div>
+    </div>
+  </div>
+
+  <p class="sub"><a href="https://github.com/armantalat/persian-pronunciation">Back to GitHub Repository</a></p>
+</body>
+</html>
