@@ -17,16 +17,43 @@ This harness separates **linguistic rules** (`SKILL.md`, `references/rules.md`),
 
 ## Audio Demos (Before vs. After Skill)
 
-> **[🎧 Listen & Compare Online (Interactive Audio Player)](https://armantalat.github.io/persian-pronunciation/)** — Play all samples side-by-side in your browser without downloading.
-
 All demos were generated using `gemini-2.5-flash-preview-tts` with identical voice and style prompts—the only difference is the input text prepared by `persian-pronunciation`.
 
-| Style & Voice | Raw Input (Without Skill) | Prepared Input (With Skill) | Audio Comparison |
-| :--- | :--- | :--- | :--- |
-| **Epic / Classical** (`Fenrir`) | `یل نریمان گرز گران برداشت و بر سر دشمن تاخت` | `یَلِ نَریمان گُرزِ گِران بَرداشت و بَر سَرِ دُشمن تاخت` | [Raw](demo/epic_raw.wav) · [With Skill](demo/epic_skill.wav) |
-| **Colloquial** (`Puck`) | `آخه دیگه نمی‌شه، می‌خوام برم سر کار ولی خوابم میاد` | `آخه دیگه نمی‌شه، می‌خوام بِرَم سَرِ کار وَلی خوابَم میاد` | [Raw](demo/colloquial_raw.wav) · [With Skill](demo/colloquial_skill.wav) |
-| **Ghazal / Lyrical** (`Aoede`) | `مهر تو در دل ماست، شمع شب تار ماست` | `مِهرِ تو دَر دِلِ ماست، شَمعِ شَبِ تارِ ماست` | [Raw](demo/ghazal_raw.wav) · [With Skill](demo/ghazal_skill.wav) |
-| **Mixed Poetry** (`Aoede`) | `در خانه مهر، گل سرخ باغ خوش می‌خندد / شیر ژیان از خواب شبانه بیدار شد` | `دَر خانه‌یِ مِهر، گُلِ سُرخِ باغ خُوش می‌خندد / شیرِ ژیان اَز خوابِ شبانه بیدار شُد` | [Raw](demo/without_skill.wav) · [With Skill](demo/with_skill.wav) |
+### 1. Epic / Classical (`Fenrir`)
+- **Without Skill (Raw):** `یل نریمان گرز گران برداشت و بر سر دشمن تاخت`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/epic_raw.mp4
+
+- **With Skill:** `یَلِ نَریمان گُرزِ گِران بَرداشت و بَر سَرِ دُشمن تاخت`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/epic_skill.mp4
+
+### 2. Colloquial (`Puck`)
+- **Without Skill (Raw):** `آخه دیگه نمی‌شه، می‌خوام برم سر کار ولی خوابم میاد`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/colloquial_raw.mp4
+
+- **With Skill:** `آخه دیگه نمی‌شه، می‌خوام بِرَم سَرِ کار وَلی خوابَم میاد`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/colloquial_skill.mp4
+
+### 3. Ghazal / Lyrical (`Aoede`)
+- **Without Skill (Raw):** `مهر تو در دل ماست، شمع شب تار ماست`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/ghazal_raw.mp4
+
+- **With Skill:** `مِهرِ تو دَر دِلِ ماست، شَمعِ شَبِ تارِ ماست`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/ghazal_skill.mp4
+
+### 4. Mixed Poetry (`Aoede`)
+- **Without Skill (Raw):** `در خانه مهر، گل سرخ باغ خوش می‌خندد / شیر ژیان از خواب شبانه بیدار شد`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/without_skill.mp4
+
+- **With Skill:** `دَر خانه‌یِ مِهر، گُلِ سُرخِ باغ خُوش می‌خندد / شیرِ ژیان اَز خوابِ شبانه بیدار شُد`
+
+https://github.com/armantalat/persian-pronunciation/raw/main/demo/with_skill.mp4
 
 ---
 
