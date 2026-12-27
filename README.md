@@ -1,0 +1,59 @@
+# Persian Pronunciation Harness (`persian-pronunciation`)
+
+A lightweight, agent-agnostic skill and CLI harness for checking and preparing Persian lyrics, poetry, and narration before sending them to AI voice/music models (such as **Suno**, **ElevenLabs**, and **Gemini TTS**).
+
+Works with **Claude**, **Antigravity**, **Cursor**, **Codex**, **Windsurf**, or as a standalone Python CLI.
+
+## Why This Exists
+AI voice and music models often mispronounce Persian text due to:
+- Missing **ezafe (`کسرهٔ اضافه`)**
+- **Homographs (`هم‌نگاشت‌ها`)** like `مهر` (*mehr* vs *mohr*), `گل` (*gol* vs *gel*), `در` (*dar* vs *dor*)
+- **Silent `و` (`واو معدوله`)** in words like `خوش`, `خواب`, `خواهر`
+- **Final `ه`** (silent `-e` vs pronounced `-h`)
+
+This harness separates **linguistic rules** (`SKILL.md`, `references/rules.md`), **deterministic validation** (`scripts/pron.py`, `references/lexicon.csv`), and **human-in-the-loop approval** (`assets/review.html`).
+
+---
+
+## Audio Demos (Before vs. After Skill)
+
+All demos were generated using `gemini-2.5-flash-preview-tts` with identical voice and style prompts—the only difference is the input text prepared by `persian-pronunciation`.
+
+| Style & Voice | Raw Input (Without Skill) | Prepared Input (With Skill) | Audio Comparison |
+| :--- | :--- | :--- | :--- |
+| **Epic / Classical** (`Fenrir`) | `یل نریمان گرز گران برداشت و بر سر دشمن تاخت` | `یَلِ نَریمان گُرزِ گِران بَرداشت و بَر سَرِ دُشمن تاخت` | [Raw](demo/epic_raw.wav) · [With Skill](demo/epic_skill.wav) |
+| **Colloquial** (`Puck`) | `آخه دیگه نمی‌شه، می‌خوام برم سر کار ولی خوابم میاد` | `آخه دیگه نمی‌شه، می‌خوام بِرَم سَرِ کار وَلی خوابَم میاد` | [Raw](demo/colloquial_raw.wav) · [With Skill](demo/colloquial_skill.wav) |
+| **Ghazal / Lyrical** (`Aoede`) | `مهر تو در دل ماست، شمع شب تار ماست` | `مِهرِ تو دَر دِلِ ماست، شَمعِ شَبِ تارِ ماست` | [Raw](demo/ghazal_raw.wav) · [With Skill](demo/ghazal_skill.wav) |
+| **Mixed Poetry** (`Aoede`) | `در خانه مهر، گل سرخ باغ خوش می‌خندد / شیر ژیان از خواب شبانه بیدار شد` | `دَر خانه‌یِ مِهر، گُلِ سُرخِ باغ خُوش می‌خندد / شیرِ ژیان اَز خوابِ شبانه بیدار شُد` | [Raw](demo/without_skill.wav) · [With Skill](demo/with_skill.wav) |
+
+---
+
+## Features
+- **Minimalist diacritics (`اعراب حداقلی`)**: Adds diacritics only where needed (ezafe, homographs, proper nouns, archaic words).
+- **Poet's text protection**: `pron.py validate` prevents the LLM from silently altering words unless explicitly marked `respelled: true` with a note.
+- **Homograph & lexicon checking**: Flags ambiguous words (`مهر`, `گل`, `شیر`, `در`, `سر`, ...) and enforces known fixes from `references/lexicon.csv`.
+- **Human-in-the-loop lock**: `assets/review.html` requires every line to be approved before the final text can be copied.
+- **Excel-safe CSV**: `lexicon.csv` uses UTF-8 with BOM (`utf-8-sig`) so it opens cleanly in Windows Excel.
+
+## Quick Start (CLI)
+```bash
+# 1. Check a text file against the lexicon
+python scripts/pron.py check lines.txt
+
+# 2. Validate a review.json file
+python scripts/pron.py validate review.json
+
+# 3. Generate the interactive HTML review page
+python scripts/pron.py page review.json review.html
+
+# 4. Add a new learned pronunciation to lexicon.csv
+python scripts/pron.py add --word یل --roman yal --model یَل --wrong yel --note "پهلوان"
+```
+
+## Running Tests
+```bash
+python -m unittest discover -s tests -v
+```
+
+## License
+MIT

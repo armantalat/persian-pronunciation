@@ -1,0 +1,42 @@
+﻿word,type,roman,model,wrong,note
+یل,fixed,yal,یَل,yel,پهلوان
+گرز,fixed,gorz,گُرز,,سلاح
+نریمان,fixed,narimān,نَریمان,,نام خاص
+مهتاب,fixed,mahtāb,مهتاب,,
+خوش,fixed,khosh,خُوش,khavash,واو معدوله (خوانش khosh)
+خواب,fixed,khāb,خواب,khavāb,واو معدوله (خوانش khāb)
+خواهر,fixed,khāhar,خواهر,khavāhar,واو معدوله (خوانش khāhar)
+خواست,fixed,khāst,خواست,khavāst,واو معدوله (خوانش khāst)
+خواند,fixed,khānd,خواند,khavānd,واو معدوله (خوانش khānd)
+خویش,fixed,khish,خویش,khavish,واو معدوله (خوانش khish)
+خورد,fixed,khord,خُورد,khavard,واو معدوله (خوانش khord)
+شیر,ambiguous,shir,,,شیر: جانور / لبنیات / شیر آب (تلفظ یکسان در فارسی امروز ولی معنا را بررسی کن)
+گل,ambiguous,gol / gel,,,گُل یا گِل
+مرد,ambiguous,mard / mord,,,مَرد یا مُرد
+کرم,ambiguous,kerm / karam / krem,,,کِرم / کَرَم / کِرِم
+مهر,ambiguous,mehr / mohr,,,مِهر یا مُهر
+ملک,ambiguous,malek / molk / melk / malak,,,مَلِک / مُلک / مِلک / مَلَک
+کشت,ambiguous,kosht / kesht,,,کُشت یا کِشت
+شکر,ambiguous,shekar / shokr,,,شِکَر یا شُکر
+پر,ambiguous,par / por,,,پَر یا پُر
+در,ambiguous,dar / dor,,,دَر (حرف اضافه/درِ خانه) یا دُر (مروارید)
+سر,ambiguous,sar / ser,,,سَر یا سِرّ
+بر,ambiguous,bar / bor,,,بَر (حرف اضافه/آغوش) یا بُر
+تو,ambiguous,to / tu,,,تو (ضمیر) یا تو (داخل)
+نه,ambiguous,na / noh,,,نَه یا نُه
+دور,ambiguous,dur / dowr,,,دور (فاصله) یا دُور (چرخ/گردش)
+دم,ambiguous,dam / dom,,,دَم (نفس/لحظه) یا دُم
+بار,ambiguous,bār / bor,,,بار (وزن/دفعه) یا بُر
+باز,ambiguous,bāz,,,باز (دوباره/گشوده/پرنده)
+تار,ambiguous,tār,,,تار (ساز/تاریک/نخ)
+ساز,ambiguous,sāz,,,ساز (آلت موسیقی/بساز)
+شور,ambiguous,shur,,,شور (هیجان/نمکین/دستگاه موسیقی)
+شام,ambiguous,shām,,,شام (غذا/شب/سرزمین)
+تن,ambiguous,tan / ton,,,تَن (بدن) یا تُن (واحد وزن/صدا)
+کن,ambiguous,kon / kan,,,کُن (انجام بده) یا کَن (بکن)
+شمع,ambiguous,sham,,,شمع (عین آخر ممکن است بیفتد؛ در صورت نیاز بررسی کن)
+می‌خواهم,fixed,mikhāham,می‌خوام / می‌خواهم,,در متن رسمی می‌خواهم و در محاوره می‌خوام
+می‌شود,fixed,mishavad,می‌شَوَد,,در محاوره نمی‌شه/می‌شه
+نمی‌شود,fixed,nemishavad,نمی‌شَوَد,,در محاوره نمی‌شه
+دیگه,fixed,dige,دیگه,,محاوره (دیگر)
+آخه,fixed,ākhe,آخه,,محاوره (آخر)
