@@ -17,6 +17,8 @@ This harness separates **linguistic rules** (`SKILL.md`, `references/rules.md`),
 
 ## Audio Demos (Before vs. After Skill)
 
+> **[🎧 Listen & Compare Online (Interactive Audio Player)](https://armantalat.github.io/persian-pronunciation/)** — Play all samples side-by-side in your browser without downloading.
+
 All demos were generated using `gemini-2.5-flash-preview-tts` with identical voice and style prompts—the only difference is the input text prepared by `persian-pronunciation`.
 
 ### 1. Epic / Classical (`Fenrir`)
