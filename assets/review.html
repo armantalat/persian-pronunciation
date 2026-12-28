@@ -1,0 +1,21 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تأیید تلفظ</title>
+<style>:root{color-scheme:light dark}body{font-family:Vazirmatn,Tahoma,sans-serif;max-width:720px;margin:auto;padding:12px}
+.c{border:1px solid #8886;border-radius:10px;padding:10px;margin:10px 0}.approved{border-color:#2a2}.rejected{border-color:#c33}
+textarea{width:100%;box-sizing:border-box;font:inherit;font-size:1.1em}.r{direction:ltr;text-align:left;font-family:monospace}button{font:inherit;padding:6px 14px;margin:2px}</style>
+<h3>تأیید خط‌به‌خط</h3><div id="list"></div><p id="st"></p>
+<button id="copy">کپی متن نهایی</button> <button id="save">ذخیرهٔ review.json</button><textarea id="out" rows="6" readonly></textarea>
+<script>
+const D=__DATA__,L=D.lines,$=i=>document.getElementById(i);L.forEach(x=>x.status="pending");
+function el(t,c,s){const e=document.createElement(t);if(c)e.className=c;if(s)e.textContent=s;return e}
+function upd(){const n=L.filter(x=>x.status=="approved").length,ok=n==L.length;$("st").textContent=n+" از "+L.length+" تأیید شده";
+$("copy").disabled=!ok;$("out").value=ok?L.map(x=>x.model).join("\n"):""}
+L.forEach(x=>{const c=el("div","c");c.append(el("div","",x.n+". "+x.original+(x.flag?" ⚠️":"")),el("div","r",x.roman));
+if(x.note)c.append(el("small","",x.note));const t=el("textarea");t.value=x.model;c.append(t);
+const set=s=>{x.status=s;c.className="c "+s;upd()};t.oninput=()=>{x.model=t.value;set("pending")};
+for(const[s,l]of[["approved","✅ درست"],["rejected","❌ غلط"]]){const b=el("button",s,l);b.onclick=()=>set(t.value.trim()?s:"pending");c.append(b)}
+$("list").append(c)});
+$("copy").onclick=()=>{$("out").select();navigator.clipboard?.writeText($("out").value).catch(()=>{});document.execCommand("copy")};
+$("save").onclick=()=>{const a=el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:"application/json"}));a.download="review.json";a.click()};
+upd();
+</script></html>

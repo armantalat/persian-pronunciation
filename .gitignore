@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-review.html
+/review.html
 review.json
 lines.txt
 *.skill
