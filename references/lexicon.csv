@@ -10,7 +10,12 @@
 خواند,fixed,khānd,خواند,khavānd,واو معدوله (خوانش khānd)
 خویش,fixed,khish,خویش,khavish,واو معدوله (خوانش khish)
 خورد,fixed,khord,خُورد,khavard,واو معدوله (خوانش khord)
-شیر,ambiguous,shir,,,شیر: جانور / لبنیات / شیر آب (تلفظ یکسان در فارسی امروز ولی معنا را بررسی کن)
+خوار,fixed,khār,خوار,khavār,واو معدوله (خوانش khār)
+خورشید,fixed,khorshid,خُورشید,khavarshid,واو معدوله (خوانش khorshid)
+خواهش,fixed,khāhesh,خواهش,khavāhesh,واو معدوله (خوانش khāhesh)
+خواجه,fixed,khāje,خواجه,khavāje,واو معدوله (خوانش khāje)
+خود,fixed,khod,خُود,khavod,واو معدوله (خوانش khod)
+شیر,ambiguous,shir,,,شیر: جانور / لبنیات / شیر آب
 گل,ambiguous,gol / gel,,,گُل یا گِل
 مرد,ambiguous,mard / mord,,,مَرد یا مُرد
 کرم,ambiguous,kerm / karam / krem,,,کِرم / کَرَم / کِرِم
@@ -34,9 +39,48 @@
 شام,ambiguous,shām,,,شام (غذا/شب/سرزمین)
 تن,ambiguous,tan / ton,,,تَن (بدن) یا تُن (واحد وزن/صدا)
 کن,ambiguous,kon / kan,,,کُن (انجام بده) یا کَن (بکن)
-شمع,ambiguous,sham,,,شمع (عین آخر ممکن است بیفتد؛ در صورت نیاز بررسی کن)
+شمع,ambiguous,sham,,,شمع (عین آخر ممکن است بیفتد)
+سیر,ambiguous,sir / seyr,,,سیر (گیاه/معده پر) یا سِیر (گردش)
+گرد,ambiguous,gerd / gard / gord,,,گِرد (دایره) / گَرد (غبار) / گُرد (پهلوان)
+سحر,ambiguous,sahar / sehr,,,سَحَر (سپیده‌دم) یا سِحر (جادو)
+علم,ambiguous,elm / alam,,,عِلم (دانش) یا عَلَم (پرچم)
+قسم,ambiguous,qasam / qesm,,,قَسَم (سوگند) یا قِسم (نوع)
+عمر,ambiguous,omr / amr,,,عُمر (زندگی) یا عَمرو
+خرم,fixed,khorram,خُرَّم,,شاداب (با تشدید)
+دولت,fixed,dowlat,دُولَت,,تلفظ ow
+نوبت,fixed,nowbat,نُوبَت,,تلفظ ow
+روشن,fixed,rowshan,رُوشَن,,تلفظ ow
+گوهر,fixed,gowhar,گُوهَر,,تلفظ ow
+شوهر,fixed,showhar,شُوهَر,,تلفظ ow
+جوهر,fixed,jowhar,جُوهَر,,تلفظ ow
+مثلاً,fixed,masalan,مثلاً,,تنوین نصب
+واقعاً,fixed,vāqe'an,واقعاً,,تنوین نصب
+اصلاً,fixed,aslan,اصلاً,,تنوین نصب
+حتماً,fixed,hatman,حتماً,,تنوین نصب
+لطفاً,fixed,lotfan,لطفاً,,تنوین نصب
+اول,fixed,avval,اَوَّل,,تشدید
+دوم,fixed,dovvom,دُوُّم,,تشدید
+سوم,fixed,sevvom,سِوُّم,,تشدید
+مهم,fixed,mohem,مُهِم,,ضمه روی میم
+معلم,fixed,mo'allem,مُعَلِّم,,تشدید و عین
+مطمئن,fixed,motma'en,مُطمَئِن,,همزه وسط
+تلفظ,fixed,talaffoz,تَلَفُّظ,,تشدید
+توجه,fixed,tavajjoh,تَوَجُّه,,تشدید
+تصور,fixed,tasavvor,تَصَوُّر,,تشدید
+تحمل,fixed,tahammol,تَحَمُّل,,تشدید
+تشکر,fixed,tashakkor,تَشَکُّر,,تشدید
+تبسم,fixed,tabassom,تَبَسُّم,,تشدید
 می‌خواهم,fixed,mikhāham,می‌خوام / می‌خواهم,,در متن رسمی می‌خواهم و در محاوره می‌خوام
-می‌شود,fixed,mishavad,می‌شَوَد,,در محاوره نمی‌شه/می‌شه
+می‌شود,fixed,mishavad,می‌شَوَد,,در محاوره می‌شه
 نمی‌شود,fixed,nemishavad,نمی‌شَوَد,,در محاوره نمی‌شه
 دیگه,fixed,dige,دیگه,,محاوره (دیگر)
 آخه,fixed,ākhe,آخه,,محاوره (آخر)
+یه,fixed,ye,یِه,,محاوره (یک)
+واسه,fixed,vāse,واسه,,محاوره (برای)
+اگه,fixed,age,اَگه,,محاوره (اگر)
+مگه,fixed,mage,مَگه,,محاوره (مگر)
+بذار,fixed,bezār,بِذار,,محاوره (بگذار)
+می‌دونم,fixed,midunam,می‌دونم,,محاوره (می‌دانم)
+نمی‌دونم,fixed,nemidunam,نمی‌دونم,,محاوره (نمی‌دانم)
+می‌تونم,fixed,mitunam,می‌تونم,,محاوره (می‌توانم)
+نمی‌تونم,fixed,nemitunam,نمی‌تونم,,محاوره (نمی‌توانم)
