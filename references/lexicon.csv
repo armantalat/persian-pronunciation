@@ -84,3 +84,50 @@
 نمی‌دونم,fixed,nemidunam,نمی‌دونم,,محاوره (نمی‌دانم)
 می‌تونم,fixed,mitunam,می‌تونم,,محاوره (می‌توانم)
 نمی‌تونم,fixed,nemitunam,نمی‌تونم,,محاوره (نمی‌توانم)
+فناوری,fixed,fanāvari,فَناوَری,,فناوری (با فتحه روی ف)
+الگوریتم,fixed,algoritm,اَلگوریتم,,تلفظ استاندارد
+پروژه,fixed,porozhe,پُروژه,,تلفظ رایج فارسی
+پلتفرم,fixed,platform,پِلَتفُرم,,وام‌واژه
+محتوا,fixed,mohtavā,مُحتَوا,,تولید محتوا
+کیفیت,fixed,keyfiyat,کِیفیَّت,,تشدید یاء
+سرعت,fixed,sorat,سُرعَت,,ضمه روی سین
+امنیت,fixed,amniyat,اَمنیَّت,,تشدید یاء
+نسخه,fixed,noskhe,نُسخه,,ضمه روی نون
+هزینه,fixed,hazine,هَزینه,,فتحه روی ه
+درآمد,fixed,darāmad,دَرآمَد,,
+تحلیل,fixed,tahlil,تَحلیل,,
+گزارش,fixed,gozāresh,گُزارِش,,ضمه روی گاف
+تجربه,fixed,tajrobe,تَجرُبه,,ضمه روی راء
+مقایسه,fixed,moqāyese,مُقایِسه,,ضمه روی میم
+پیشنهاد,fixed,pishnahād,پیشنَهاد,,
+دوره,ambiguous,dowre / dore,,,دُوره (زمان/آموزشی) یا دُرّه
+سهم,fixed,sahm,سَهم,,
+رشد,fixed,roshd,رُشد,,ضمه روی راء
+خبر,fixed,khabar,خَبَر,,
+سفر,fixed,safar,سَفَر,,
+فکر,fixed,fekr,فِکر,,کسره روی ف
+شغل,fixed,shoql,شُغل,,ضمه روی شین
+عقل,fixed,aql,عَقل,,
+فصل,fixed,fasl,فَصل,,
+اصل,fixed,asl,اَصل,,
+مثل,ambiguous,mesl / masal,,,مِثل (مانند) یا مَثَل (ضرب‌المثل)
+نقد,fixed,naqd,نَقد,,
+وعده,fixed,vade,وَعْده,,
+صحنه,fixed,sahne,صَحنه,,
+لحظه,fixed,lahze,لَحظه,,
+چطور,fixed,chetor,چِطُور,,محاوره/سوالی
+چطوری,fixed,chetori,چِطُوری,,محاوره
+کی,ambiguous,key / ki,,,کِی (چه زمانی) یا کی (چه کسی)
+دقیقاً,fixed,daqiqan,دقیقاً,,تنوین نصب
+کاملاً,fixed,kāmelan,کاملاً,,تنوین نصب
+معمولاً,fixed,mamulan,معمولاً,,تنوین نصب
+احتمالاً,fixed,ehtemālan,احتمالاً,,تنوین نصب
+ظاهراً,fixed,zāheran,ظاهراً,,تنوین نصب
+خلاصه,fixed,kholāse,خُلاصه,,ضمه روی خ
+مخصوصاً,fixed,makhsusan,مخصوصاً,,تنوین نصب
+عجیبه,fixed,ajibe,عَجیبه,,محاوره
+جالبه,fixed,jālebe,جالِبه,,محاوره
+مهمه,fixed,mohemme,مُهِمّه,,محاوره
+لازمه,fixed,lāzeme,لازِمه,,محاوره
+طبیعیه,fixed,tabiiye,طَبیعیه,,محاوره
+واقعیه,fixed,vāqeiyye,واقِعیه,,محاوره
